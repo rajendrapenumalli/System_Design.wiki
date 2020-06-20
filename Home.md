@@ -25,6 +25,9 @@
 * Load Balancer
 * Horizontal scaling
 * Caching
+  * Caching Strategies
+* Event Driven Programming
+  * Web Hooks
 * Content Delivery Networks
 * Database sharding
 * Web Services
