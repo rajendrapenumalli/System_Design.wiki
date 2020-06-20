@@ -8,6 +8,7 @@
   * Scalability
   * Reliability
   * Maintainability
+  * Capacity
 * Service Level Agreements
 * Service Level Objectives
 * 2-Tier Application
