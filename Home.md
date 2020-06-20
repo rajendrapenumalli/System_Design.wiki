@@ -9,8 +9,13 @@
   * Reliability
   * Maintainability
   * Capacity
-* Service Level Agreements
-* Service Level Objectives
+  * Availability
+* High Availability
+* Resilience
+* Error Tolerance
+* Service Level Agreements SAL
+* Service Level Objectives SLO
+* Client Server
 * 2-Tier Application
 * 3-Tier Application
 * N-Tier Application
@@ -34,14 +39,16 @@
 * Monolithic Architecture
 * Micro Service Architecture
 * Service Oriented Architecture
-* Event Driven Architecture
+* Event Driven or Reactive or Non-blocking Architecture
 * Layered Architecture
    *   Presentation layer
    *   Application layer
    *   Business logic layer
    *   Data access layer
 * Transactional Data Base
-
+* P2P Architecture
+* Push Model
+* Pull Model
 #### Systems thinking skills
 * 10,000-meter thinking
 * system-as-cause thinking
