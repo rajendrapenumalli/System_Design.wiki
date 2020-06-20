@@ -15,7 +15,7 @@
   * Clustering
   * Replication
 * Resilience
-* Reliability Engineering
+* Soft Reliability Engineering
 * Error Tolerance
 * Service Level Agreements SAL
 * Service Level Objectives SLO
