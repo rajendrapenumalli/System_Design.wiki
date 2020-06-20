@@ -22,6 +22,12 @@
 * Caching
 * Content Delivery Networks
 * Database sharding
+* Web Services
+  * RPC
+  * SOAP
+  * REST
+* B2B
+* B2C
 * Micro Services
 * API for Read ,Write, Write Async, Write Queing, Read Through cache
 * CDN
