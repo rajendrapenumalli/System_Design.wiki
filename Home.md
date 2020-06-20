@@ -65,6 +65,12 @@
   * Key Value Database
   * Time Series Database
   * Wide-Column Database
+* Mobile Applications
+   *  Native Application 
+   *  Hybrid Application 
+   *  Responsive Design
+   *  Progressive Applications
+* Tech Stacks
 #### Systems thinking skills
 * 10,000-meter thinking
 * System-as-cause thinking
