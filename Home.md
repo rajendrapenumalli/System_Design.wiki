@@ -11,6 +11,9 @@
   * Capacity
   * Availability
 * High Availability
+  * Redundency
+  * Clustering
+  * Replication
 * Resilience
 * Reliability Engineering
 * Error Tolerance
