@@ -34,6 +34,7 @@
 * B2B
 * B2C
 * Micro Services
+* Micro Front ends
 * API for Read ,Write, Write Async, Write Queing, Read Through cache
 * CDN
 * Monolithic Architecture
@@ -66,6 +67,7 @@
 * https://www.8bitmen.com/
 * https://thesystemsthinker.com
 * https://www.processon.com/
+* https://micro-frontends.org/
 
 #### Courses to Learn:
 * https://www.educative.io/courses/introduction-microservice-principles-concepts
