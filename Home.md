@@ -50,6 +50,18 @@
 * P2P Architecture
 * Push Model
 * Pull Model
+* Databases
+  * CAP Theorem
+  * Database Constraints
+  * Database Normalization
+* Types of Databases
+  * Relational Database
+  * Document Oriented Database
+  * Graph Database
+  * Key Value Database
+  * Time Series Database
+  * Wide-Column Database
+
 #### Systems thinking skills
 * 10,000-meter thinking
 * system-as-cause thinking
@@ -71,6 +83,7 @@
 
 #### Courses to Learn:
 * https://www.educative.io/courses/introduction-microservice-principles-concepts
+* https://www.educative.io/courses/web-application-software-architecture-101
 
 #### Drawing Utilities
 * https://app.diagrams.net/
