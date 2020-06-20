@@ -1,8 +1,13 @@
 ### Important Concepts
-* System Deign Goals
+* System Primary Design Goals
   * Business needs/Goals/Strategy
-  * target Quality Goals
-* Reliability
+  * Target Quality Goals
+* System Characteristics
+  * Performance
+  * Fault tolerance
+  * Scalability
+  * Reliability
+  * Maintainability
 * Service Level Agreements
 * Service Level Objectives
 * 2-Tier Application
@@ -30,6 +35,16 @@
    *   Data access layer
 * Transactional Data Base
 
+#### Systems thinking skills
+* 10,000-meter thinking
+* system-as-cause thinking
+* dynamic thinking
+* operational thinking
+* closed-loop thinking
+* scientific thinking
+* empathic thinking
+* generic thinking
+
  
 #### References:
 * https://github.com/donnemartin/system-design-primer/blob/master/README.md
@@ -37,6 +52,9 @@
 * https://www.8bitmen.com/
 * https://thesystemsthinker.com
 * https://www.processon.com/
+
+#### Courses to Learn:
+* https://www.educative.io/courses/introduction-microservice-principles-concepts
 
 #### Drawing Utilities
 * https://app.diagrams.net/
