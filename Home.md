@@ -36,12 +36,12 @@
 * Database sharding
 * Web Services
   * RPC
-  * SOAP
-  * REST
-* B2B
-* B2C
+  * SOAP,WSDL
+  * REST,WADL,Swagger,RAML
 * Micro Services
 * Micro Front ends
+* B2B
+* B2C
 * API for Read ,Write, Write Async, Write Queing, Read Through cache
 * CDN
 * Monolithic Architecture
