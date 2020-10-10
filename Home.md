@@ -74,6 +74,7 @@
    *  Responsive Design
    *  Progressive Applications
 * Tech Stacks
+
 #### Systems thinking skills
 * 10,000-meter thinking
 * System-as-cause thinking
@@ -83,16 +84,20 @@
 * Scientific thinking
 * Empathic thinking
 * Generic thinking
+
 #### References:
 * https://github.com/donnemartin/system-design-primer/blob/master/README.md
+* https://gist.github.com/vasanthk/485d1c25737e8e72759f
 * https://medium.com/rtkal/distributed-cache-design-348cbe334df1?source=linkShare-d1e79d7e45ec-1592537620&_branch_match_id=751641775707499758
 * https://www.8bitmen.com/
 * https://thesystemsthinker.com
 * https://www.processon.com/
 * https://micro-frontends.org/
+
 #### Courses to Learn:
 * https://www.educative.io/courses/introduction-microservice-principles-concepts
 * https://www.educative.io/courses/web-application-software-architecture-101
+
 #### Drawing Utilities
 * https://app.diagrams.net/
 
